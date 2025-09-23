@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on fivem scripts<br>👯 I’m looking to collaborate on anything qbcore<br>⚡ Fun fact i am so lost rn
+🔭 I’m currently working on NOTHING!!!<br>👯 I’m looking to collaborate on anything qbcore<br>⚡ Fun fact i am so lost rn
 
 
 ## 🌐 Socials:
